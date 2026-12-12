@@ -10,24 +10,22 @@ Fix **fivem optimization pc** on Windows 10/11. Built for PC gamers — **direct
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **FiveM Optimization** for Windows.
+> **This is the download page.** Use the link below to get **FiveM Optimization** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[fivemopz.kolmods.com](https://fivemopz.kolmods.com/)** |
-| **Full URL** | `https://fivemopz.kolmods.com/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Install](https://doptvxdnktq.praldexon.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[fivemopz.kolmods.com](https://fivemopz.kolmods.com/)** in your browser
+1. Open **[Install](https://doptvxdnktq.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
----
 
 ## About
 
